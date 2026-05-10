@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../css/styles.css">
+    <link rel="shortcut icon" href="./../imagenes/favicon/favicon.png" type="image/x-icon">
+    <title>Registrarse</title>
+</head>
+
+<body>
+    <header id="home">
+        <h1>STARDEW VALLEY</h1>
+        <nav id="nav_home">
+            <a href="./../index.html">Inicio</a>
+            <a href="./stardew-valley-calendar.html">Calendario</a>
+            <a href="./register.html">Registrarse</a>
+            <a href="./login.html">Iniciar Sesión</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-container">
+            <div class="form-container">
+                <h2 class="section-header">Crear cuenta</h2>
+                <form action="#" method="post" class="form-register-logIn">
+                    <!-- Nombre de Usuario -->
+                    <label for="userName">Nombre de Usuario: (<span class="required">*</span>)</label>
+                    <input type="text" id="userName" name="userName" placeholder="Ej: FarmerAlex" required>
+
+                    <!-- Email -->
+                    <label for="email">Correo electrónico: (<span class="required">*</span>)</label>
+                    <input type="email" id="email" name="email" placeholder="Ej: correo@ejemplo.com" required>
+
+                    <!-- Contraseña -->
+                    <label for="password">Contraseña: (<span class="required">*</span>)</label>
+                    <input type="password" id="password" name="password" placeholder="****" required>
+
+                    <!-- Confirmar contraseña -->
+                    <label for="confirm-password">Confirmar contraseña: (<span class="required">*</span>)</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="****" required>
+
+                    <!-- Nombre de la granja -->
+                    <label for="farm-name">Nombre de la granja: (opcional)</label>
+                    <input type="text" id="farm-name" name="farm-name" placeholder="Ej: Granja Estrella">
+
+                    <button type="submit" class="submit-button">Registrarse</button>
+                </form>
+
+                <p class="auth-link">
+                    ¿Ya tienes cuenta? <a href="./login.html">Inicia sesión</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="platform">
+            <h3 class="footer-title">PLATAFORMAS DISPONIBLES</h3>
+            <ol type="A">
+                <li class="steam-link">
+                    <a href="https://store.steampowered.com/app/413150/Stardew_Valley/?l=spanish">
+                        <img src="./../imagenes/plataformas/platform-steam_small.png" alt="STEAM" title="STEAM">
+                    </a>
+                </li>
+                <li class="app-store-link">
+                    <a href="https://apps.apple.com/es/app/stardew-valley/id1406710800">
+                        <img src="./../imagenes/plataformas/platform-ios_small.png" alt="App Store" title="App Store">
+                    </a>
+                </li>
+                <li class="google-play-link">
+                    <a href="https://play.google.com/store/apps/details?id=com.chucklefish.stardewvalley&hl=es-ES">
+                        <img src="./../imagenes/plataformas/platform-play_small.png" alt="Google Play" title="Google Play">
+                    </a>
+                </li>
+                <li class="nintendo-link">
+                    <a href="https://www.nintendo.com/us/store/products/stardew-valley-switch/">
+                        <img src="./../imagenes/plataformas/platform-switch.png" alt="Nintendo Switch"
+                            title="Nintendo Switch">
+                    </a>
+                </li>
+                <li class="ps4-link">
+                    <a href="https://store.playstation.com/es-es/product/EP2319-CUSA26625_00-2010147637670638">
+                        <img src="./../imagenes/plataformas/platform-ps4_small.png" alt="PS4" title="PS4">
+                    </a>
+                </li>
+                <li class="xbox-link">
+                    <a href="https://www.xbox.com/es-es/games/store/stardew-valley/C3D891Z6TNQM">
+                        <img src="./../imagenes/plataformas/platform-xbox_small.png" alt="Xbox One" title="Xbox One">
+                    </a>
+                </li>
+            </ol>
+        </div>
+        <div id="copyright">
+            <h3 class="footer-title">&copy; Copyright Stardew Valley | ConcernedApe 2026</h3>
+        </div>
+    </footer>
+
+</body>
+
+</html>

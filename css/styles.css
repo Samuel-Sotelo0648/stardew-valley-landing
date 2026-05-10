@@ -1,0 +1,364 @@
+/* =================== ESTILOS GENERALES ===================*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-image: url(./../imagenes/backgrounds/Fondo-Body.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container {
+    background-color: rgba(209, 248, 255, 0.67);
+    border: 2px solid #A7D7F9;
+    margin: 2.5rem 5rem;
+}
+
+.sections-container {
+    margin: 3rem 2rem;
+}
+
+
+.sections {
+    background-color: rgba(255, 255, 255, 0.58);
+    border: 2px solid #8DCAF0;
+    border-radius: 8px;
+    margin: 0.5rem;
+    padding: 2rem;
+}
+
+.section-header {
+    text-align: center;
+    margin: 0.5rem 0 1rem 0;
+}
+
+a {
+    text-decoration: none;
+    color: #0645ad;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+li {
+    list-style-type: none;
+}
+
+
+/* =================== HEADER PRINCIPAL =================== */
+#home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #151152;
+    border-bottom: 3px solid #6B3710;
+    padding: 1.5rem 4rem;
+    margin-bottom: 2rem;
+}
+
+/* =================== TITULO =================== */
+#home h1 {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #FFD921;
+    text-shadow: 2px 2px #B52121;
+}
+
+/* =================== NAV HEADER =================== */
+#nav_home {
+    display: flex;
+    gap: 1rem;
+}
+
+#nav_home a {
+    font-weight: 700;
+    color: #DDA059;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+#nav_home a:hover {
+    background-color: #FFD921;
+    color: #151152;
+}
+
+/* =================== DECORACION SEGUNDO NAV =================== */
+.secondary-nav {
+    border: 8px outset #f28c28;
+    border-radius: 4px;
+    background-color: rgba(209, 248, 255, 0.67);
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.secondary-nav ul {
+    padding: 1rem;
+}
+
+.secondary-nav ul li {
+    list-style: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+
+.secondary-nav ul li a {
+    font-size: large;
+    font-weight: 600;
+}
+
+/* Decoracion a la seccion ¿QUÉ ES STARDEW VALLEY? */
+.stardew-image {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0 0.5rem 0;
+    text-align: center;
+}
+
+/* Decoracion de los personajes */
+
+.section-text {
+    width: 95%;
+    text-align: justify;
+}
+
+.marriage-candidates-title,
+.villagers-title {
+    border-bottom: 2px solid gray;
+    margin: 1.5rem 0;
+}
+
+.group-title {
+    background-color: #03A007;
+    border: 2px solid #007448;
+    border-radius: 3px;
+    color: white;
+    text-shadow: 2px 2px #00321f;
+    text-align: center;
+    padding: 0.2rem 0;
+    width: 40%;
+    margin: 0 auto;
+}
+
+.character-gallery {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+    flex-wrap: wrap;
+}
+
+.character-row {
+    display: flex;
+    justify-content: center;
+}
+
+.character-card {
+    padding: 0.5rem;
+}
+
+.character-card figcaption {
+    text-align: center;
+}
+
+
+/* Decoracion a la seccion mascotas */
+.pet_images {
+    display: flex;
+    justify-self: center;
+}
+
+.pet_images img {
+    margin: 1rem 0.5rem;
+}
+
+/* Decoracion a la seccion animales */
+.animal_images {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 2rem;
+}
+
+.animal-type {
+    background-color: #03A007;
+    border: 2px solid #007448;
+    border-radius: 3px;
+    color: white;
+    text-shadow: 2px 2px #00321f;
+    text-align: center;
+    margin-bottom: 1rem;
+    padding: 0.2rem 2rem;
+}
+
+/* Decoracion a la seccion Stardew Valley Trailer */
+#stardew_valley_trailer,
+#stardew_valley_music {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#stardew_valley_trailer video,
+.stardew-image img {
+    border: 2px solid #8DCAF0;
+    border-radius: 10px;
+    box-shadow: 5px 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Decoracion a la Obertura de Stardew Valley */
+.stardew-valley-audio {
+    width: 100%;
+}
+
+#stardew_valley_music figure {
+    padding: 1rem 2rem;
+    background-color: rgba(100, 149, 237, 0.3);
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Decoracion a la footer */
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #C2C8CF;
+}
+
+.footer-title {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+#platform ol {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#platform img {
+    border-radius: 8px;
+}
+
+/* ==================== CSS para el archivo "stardew-valley-calendar.html" ==================== */
+
+.season-section {
+    border: 5px ridge #8DCAF0;
+    border-radius: 8px;
+    margin: 0.5rem;
+    padding: 2rem;
+}
+
+.calendar-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.table-grid {
+    display: flex;
+}
+
+.season-tables th {
+    background-color: #03A007;
+    border: 2px solid #007448;
+    color: white;
+    text-shadow: 2px 2px #00321f;
+    padding: 0.26rem 0.6rem;
+}
+
+.season-tables td {
+    background-color: rgba(255, 255, 255, 0.58);
+    border: 2px solid #8DCAF0;
+}
+
+.season-tables table {
+    border: 1.5px solid rgb(132, 174, 236);
+    border-radius: 12px;
+    padding: 0.3rem;
+}
+
+.table-grid table {
+    margin: 0.6rem;
+}
+
+.table-grid {
+    display: flex;
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.calendar-day {
+    padding: 0 1rem 0 0.3rem;
+}
+
+.calendar-event {
+    display: flex;
+    padding: 0.3rem;
+    align-items: center;
+}
+
+.calendar-event p {
+    padding: 0 0 0 0.5rem;
+}
+
+/* ==================== CSS para el archivo "register.html" ==================== */
+
+.auth-container {
+    background-color: rgba(255, 255, 255, 0.58);
+    border: 2px solid #8DCAF0;
+    border-radius: 8px;
+    margin: 5rem 14rem;
+    padding: 2rem;
+}
+
+.form-container p {
+    text-align: center;
+    margin: 0.6rem 0 0.8rem 0;
+}
+
+.form-register-logIn {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    margin: 0 auto;
+}
+
+.form-register-logIn label {
+    margin: 1.12rem 0 0.31rem 0;
+}
+
+.form-register-logIn input {
+    padding: 0.4rem;
+}
+
+.required {
+    color: red;
+}
+
+.submit-button {
+    width: 50%;
+    margin: 30px auto;
+    padding: 0.6rem;
+    background-color: #151152;
+    color: #FFD921;
+    border: 2px solid #8DCAF0;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #FFD921;
+    color: #151152;
+    border: 2px solid #6B3710;
+}
